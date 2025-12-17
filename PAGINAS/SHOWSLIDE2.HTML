@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+</head>
+<body>
+    
+    <H1>SHOWSLIDE</H1>
+    
+    <img name="pasado" width="500"  height="250">
+    
+
+    <script>
+        window.addEventListener('load', function() {
+            console.log('El contenido cargado');
+
+            var graficos=[];
+            graficos[0]="../IMAGENES/GALERIA1.JPG";
+            graficos[1]="../IMAGENES/GALERIA2.JPG";
+            graficos[2]="../IMAGENES/GALERIA3.JPG";
+            graficos[3]="../IMAGENES/GALERIA4.JPG";
+            graficos[4]="../IMAGENES/LOGO2.JPG";
+            graficos[5]="../IMAGENES/PLATOS1.JPG";
+            graficos[6]="../IMAGENES/PLATOS2.JPG";
+
+            var indiceimagenes= 0;
+
+            function cambiarimagenes(){
+
+                document.pasado.src=graficos[indiceimagenes];
+
+                if (indiceimagenes < 7) {
+                    indiceimagenes++;
+                    }
+                    else {
+                        indiceimagenes=0;
+                    }
+                
+
+            }
+            setInterval(cambiarimagenes, 3000);
+                 
+        });
+
+    </script>
+</body>
+</html>

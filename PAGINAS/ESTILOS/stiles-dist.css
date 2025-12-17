@@ -1,0 +1,26 @@
+body{background-color: rgb(7, 44, 44);
+color: antiquewhite;}
+
+.bloque{background-color: darkred;
+width: 200px;
+height: 200px;
+margin: 100px 50px 10px 200px;
+/*margin: 100px 50px 10px 200px;*/}
+
+.linea{ background-color: darkslategrey ;
+    color: antiquewhite;
+    margin-left: 100px; }
+
+.texto{background-color: aqua;
+color: brown;}
+
+.botones{
+    background-color: rgb(24, 24, 230);
+    padding-top: 10px;
+    padding-bottom: 20px;
+}
+.boton{
+    margin-left: 100px;
+    margin-right: 100px;
+    padding: 25px 50px;
+}

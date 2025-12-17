@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript">
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+    </script>
+</head>
+<body onLoad="MM_preloadImages('../IMAGENES/GALERIA3.jpg','../IMAGENES/GALERIA4.jpg','../IMAGENES/GALERIA2.jpg')">
+    <H1>GALERIA</H1>
+    <div align="center">
+      <table width="780" border="1">
+        <tr>
+          <td width="237" align="center" valign="top"><p><img src="../IMAGENES/GALERIA3.jpg" alt="" name="IMAGEN1" width="229" height="145" id="IMAGEN1" onMouseOver="MM_swapImage('sinnombre &lt;img&gt;','','../IMAGENES/GALERIA3.jpg',1)"><img src="../IMAGENES/GALERIA4.jpg" name="IMAGEN2" width="235" height="167" id="IMAGEN2" onMouseOver="MM_swapImage('sinnombre &lt;img&gt;','','../IMAGENES/GALERIA4.jpg',1)"><img src="../IMAGENES/GALERIA2.jpg" alt="SANDIWSH" name="IMAGEN3" width="237" height="142" id="IMAGEN3" onMouseOver="MM_swapImage('sinnombre &lt;img&gt;','','../IMAGENES/GALERIA2.jpg',1)"></p></td>
+          <td width="527" align="center" valign="middle"><img src="../IMAGENES/GALERIA3.jpg" alt="" width="501" height="396"></td>
+        </tr>
+        </table>
+    </div>
+    <H1>&nbsp;</H1>
+    
+    <CENTer>
+      <BR></BR>
+      <BR></BR></CENTer>
+</body>
+</html>
